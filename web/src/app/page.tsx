@@ -25,26 +25,26 @@ export default function Home() {
   return (
     <>
       {/* Hero */}
-      <section className="relative mt-4 overflow-hidden rounded-3xl bg-navy text-white sm:mt-6">
+      <section className="relative mt-3 overflow-hidden rounded-3xl bg-navy text-white sm:mt-6">
         <div aria-hidden className="absolute inset-0 bg-[radial-gradient(60%_80%_at_80%_40%,rgba(59,130,246,.45),transparent_70%),radial-gradient(40%_60%_at_10%_100%,rgba(99,102,241,.25),transparent_70%)]" />
         <div aria-hidden className="absolute inset-0 opacity-[.07] [background-image:linear-gradient(rgba(255,255,255,.6)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.6)_1px,transparent_1px)] [background-size:48px_48px] [mask-image:radial-gradient(70%_70%_at_70%_50%,black,transparent)]" />
-        <div className="relative grid items-center gap-6 lg:grid-cols-[1.05fr_1fr]">
-          <div className="px-6 pt-10 sm:px-12 sm:pt-14 lg:py-20 lg:pl-16">
+        <div className="relative grid items-center gap-5 sm:gap-6 lg:grid-cols-[1.05fr_1fr]">
+          <div className="px-5 pt-7 sm:px-12 sm:pt-14 lg:py-20 lg:pl-16">
             <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs font-medium text-white/80 backdrop-blur"><span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />New season arrivals are in</span>
-            <h1 className="mt-5 text-[38px] font-extrabold leading-[1.02] tracking-[-.035em] sm:text-6xl lg:text-[68px]">Upgrade your<br /><span className="bg-gradient-to-r from-blue-300 via-sky-200 to-indigo-200 bg-clip-text text-transparent">everyday.</span></h1>
-            <p className="mt-5 max-w-md text-base leading-relaxed text-white/70 sm:text-lg">The latest phones, smartwatches and headphones — genuine, under official warranty and delivered fast across Bangladesh.</p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/products" className="btn h-12 bg-white px-6 text-[15px] text-navy hover:bg-blue-50">Shop now<Icon name="arrow" className="h-4 w-4" /></Link>
-              <Link href="/offers" className="btn h-12 border border-white/20 px-6 text-[15px] text-white hover:bg-white/10">View deals</Link>
+            <h1 className="mt-4 text-[34px] font-extrabold leading-[1.04] tracking-[-.035em] min-[380px]:text-[38px] sm:mt-5 sm:text-6xl lg:text-[68px]">Upgrade your<br /><span className="bg-gradient-to-r from-blue-300 via-sky-200 to-indigo-200 bg-clip-text text-transparent">everyday.</span></h1>
+            <p className="mt-3 max-w-md text-[15px] leading-relaxed text-white/70 sm:mt-5 sm:text-lg">The latest phones, smartwatches and headphones — genuine, under official warranty and delivered fast across Bangladesh.</p>
+            <div className="mt-6 grid grid-cols-2 gap-3 sm:mt-8 sm:flex sm:flex-wrap">
+              <Link href="/products" className="btn h-12 bg-white px-4 text-[15px] text-navy hover:bg-blue-50 sm:px-6">Shop now<Icon name="arrow" className="h-4 w-4" /></Link>
+              <Link href="/offers" className="btn h-12 border border-white/20 px-4 text-[15px] text-white hover:bg-white/10 sm:px-6">View deals</Link>
             </div>
             <dl className="mt-10 hidden grid-cols-3 gap-6 border-t border-white/10 pt-6 sm:grid sm:max-w-md">
               {[["10,000+", "Happy customers"], ["4.8★", "Average rating"], ["1–2 days", "Dhaka delivery"]].map(([v, l]) => <div key={l}><dt className="sr-only">{l}</dt><dd className="text-xl font-bold tracking-tight">{v}</dd><dd className="mt-0.5 text-xs text-white/50">{l}</dd></div>)}
             </dl>
           </div>
-          <div className="relative px-6 pb-8 sm:px-12 sm:pb-12 lg:py-12 lg:pl-0 lg:pr-12">
+          <div className="relative px-5 pb-5 sm:px-12 sm:pb-12 lg:py-12 lg:pl-0 lg:pr-12">
             <div aria-hidden className="absolute inset-x-10 bottom-6 h-24 rounded-[100%] bg-blue-500/40 blur-3xl" />
             <div className="relative overflow-hidden rounded-2xl shadow-[0_30px_80px_-20px_rgba(0,0,0,.6)] ring-1 ring-white/15">
-              <Image src="/img/hero-products.png" alt="Headphones, smartwatch and phone" width={697} height={334} priority className="w-full" />
+              <Image src="/img/hero-products.png" alt="Headphones, smartwatch and phone" width={697} height={334} priority sizes="(min-width: 1280px) 600px, (min-width: 1024px) 50vw, 100vw" className="w-full" />
             </div>
           </div>
         </div>
